@@ -1,0 +1,98 @@
+{
+  "kind": "singleType",
+  "collectionName": "collecctions",
+  "info": {
+    "singularName": "collecction",
+    "pluralName": "collecctions",
+    "displayName": "Collecction"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "hreoCategory": {
+      "type": "string"
+    },
+    "heroTitle": {
+      "type": "string"
+    },
+    "hersoSubTitle": {
+      "type": "text"
+    },
+    "reserveBtn": {
+      "type": "string"
+    },
+    "featuredVehicle": {
+      "type": "string"
+    },
+    "featuredTitle": {
+      "type": "string"
+    },
+    "featureSubTitle": {
+      "type": "text"
+    },
+    "horsepower": {
+      "type": "string"
+    },
+    "horsepowerNum": {
+      "type": "string"
+    },
+    "mph": {
+      "type": "string"
+    },
+    "mphNum": {
+      "type": "string"
+    },
+    "topSpeed": {
+      "type": "string"
+    },
+    "topSpeedNum": {
+      "type": "string"
+    },
+    "badge": {
+      "type": "string"
+    },
+    "featureBtn": {
+      "type": "string"
+    },
+    "featureAmountPerDay": {
+      "type": "string"
+    },
+    "collectionCategory": {
+      "type": "string"
+    },
+    "categoryTitle": {
+      "type": "string"
+    },
+    "contactTitle": {
+      "type": "string"
+    },
+    "contactSubTile": {
+      "type": "text"
+    },
+    "contactBtn": {
+      "type": "string"
+    },
+    "heroBg": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "featureImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  }
+}

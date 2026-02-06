@@ -1,0 +1,128 @@
+{
+  "kind": "singleType",
+  "collectionName": "homes",
+  "info": {
+    "singularName": "home",
+    "pluralName": "homes",
+    "displayName": "Home"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "heroCategory": {
+      "type": "string"
+    },
+    "heroTiltle": {
+      "type": "string"
+    },
+    "heroSubText": {
+      "type": "text"
+    },
+    "heroPrimaryBtn": {
+      "type": "string"
+    },
+    "heroSecondBtn": {
+      "type": "string"
+    },
+    "heroBg": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "sectionCollection": {
+      "type": "string"
+    },
+    "collectionTitle": {
+      "type": "string"
+    },
+    "collectionViewAll": {
+      "type": "string"
+    },
+    "sectionExprience": {
+      "type": "string"
+    },
+    "exprienceTitle": {
+      "type": "string"
+    },
+    "exprienceSubText": {
+      "type": "text"
+    },
+    "exprienceBull1": {
+      "type": "string"
+    },
+    "exprienceBull1Sub": {
+      "type": "text"
+    },
+    "exprienceBull2": {
+      "type": "string"
+    },
+    "exprienceBull2Sub": {
+      "type": "text"
+    },
+    "exprienceBull3": {
+      "type": "string"
+    },
+    "exprienceBull3Sub": {
+      "type": "text"
+    },
+    "yearsOfExcellence": {
+      "type": "string"
+    },
+    "exprience": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "luxuryVehicles": {
+      "type": "string"
+    },
+    "yearsExperience": {
+      "type": "string"
+    },
+    "happyClients": {
+      "type": "string"
+    },
+    "clientRating": {
+      "type": "string"
+    },
+    "ctaCategory": {
+      "type": "string"
+    },
+    "ctaTiltle": {
+      "type": "string"
+    },
+    "ctaSubTitle": {
+      "type": "string"
+    },
+    "ctaBtn": {
+      "type": "string"
+    },
+    "yearsOfExcellenceNum": {
+      "type": "string"
+    },
+    "luxuryVehiclesNum": {
+      "type": "string"
+    },
+    "yearsExperienceNum": {
+      "type": "string"
+    },
+    "happyClientsNum": {
+      "type": "string"
+    },
+    "clientRatingNum": {
+      "type": "string"
+    }
+  }
+}
